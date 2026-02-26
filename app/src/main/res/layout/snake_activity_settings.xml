@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111111">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SETTINGS"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="40dp" />
+
+        <!-- Username -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Username"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/edtUsername"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:hint="Enter username"
+            android:textColor="#FFFFFF"
+            android:background="#333333"
+            android:padding="10dp"
+            android:textColorHint="#AAAAAA"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Colores del tablero -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Board Colors"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnColor1"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginRight="20dp"
+                android:background="#ADD8E6" />
+
+            <Button
+                android:id="@+id/btnColor2"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="#87CEEB" />
+        </LinearLayout>
+
+        <!-- Color de la serpiente -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Snake Color"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnSnakeColor"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:background="#66CC66"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Velocidad -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Game Speed"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <SeekBar
+            android:id="@+id/seekSpeed"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:max="2"
+            android:progress="1"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtSpeedValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Velocidad: Normal (150ms)"
+            android:textColor="#AAAAAA"
+            android:textSize="14sp"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Cabeza personalizada -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Custom Snake Head"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <ImageView
+            android:id="@+id/imgHeadPreview"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:background="#333333"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnSelectHead"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="Select Image"
+            android:textSize="16sp"
+            android:background="#2196F3"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Botón guardar -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="SAVE SETTINGS"
+            android:textSize="18sp"
+            android:background="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
